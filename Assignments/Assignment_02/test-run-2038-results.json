@@ -1,0 +1,1121 @@
+{
+  "testRun": {
+    "id": 2038,
+    "name": "Online Book Store – Cycle 1",
+    "status": "draft",
+    "executionDate": "2026-12-18T20:05:24.247Z"
+  },
+  "executions": [
+    {
+      "id": "exec-0",
+      "testCaseId": 69216,
+      "testCaseNumber": 3,
+      "testCaseName": "TC-003 Register with an invalid email format",
+      "sectionPaths": [
+        "FR-01 User Registration"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7057
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-1",
+      "testCaseId": 69220,
+      "testCaseNumber": 7,
+      "testCaseName": "TC-007 Login with a wrong password (AC-04)",
+      "sectionPaths": [
+        "FR-02 Login and Authentication"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7058
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-2",
+      "testCaseId": 69224,
+      "testCaseNumber": 11,
+      "testCaseName": "TC-011 Request a password reset email",
+      "sectionPaths": [
+        "FR-02 Login and Authentication"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7058
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-3",
+      "testCaseId": 69228,
+      "testCaseNumber": 15,
+      "testCaseName": "TC-015 Move between pages using pagination",
+      "sectionPaths": [
+        "FR-03 Browse Catalog"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7059
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-4",
+      "testCaseId": 69232,
+      "testCaseNumber": 19,
+      "testCaseName": "TC-019 Search with no matching result (AC-07)",
+      "sectionPaths": [
+        "FR-04 Search Books"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7060
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-5",
+      "testCaseId": 69236,
+      "testCaseNumber": 23,
+      "testCaseName": "TC-023 Add an in-stock book to the cart (AC-09)",
+      "sectionPaths": [
+        "FR-06 Add to Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7062
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-6",
+      "testCaseId": 69241,
+      "testCaseNumber": 28,
+      "testCaseName": "TC-028 Remove the only book from the cart (AC-11)",
+      "sectionPaths": [
+        "FR-07 Manage Cart"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7063
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-7",
+      "testCaseId": 69245,
+      "testCaseNumber": 32,
+      "testCaseName": "TC-032 Checkout with the delivery address left empty",
+      "sectionPaths": [
+        "FR-08 Checkout"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7065
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-8",
+      "testCaseId": 69253,
+      "testCaseNumber": 40,
+      "testCaseName": "TC-040 View the list of past orders (AC-15)",
+      "sectionPaths": [
+        "FR-12 Order History"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7069
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-9",
+      "testCaseId": 69257,
+      "testCaseNumber": 44,
+      "testCaseName": "TC-044 Script (XSS) attempt in the search box",
+      "sectionPaths": [
+        "NFR-02 Security"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7071
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-10",
+      "testCaseId": 69214,
+      "testCaseNumber": 1,
+      "testCaseName": "TC-001 Register with valid details (AC-01)",
+      "sectionPaths": [
+        "FR-01 User Registration"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7057
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-11",
+      "testCaseId": 69217,
+      "testCaseNumber": 4,
+      "testCaseName": "TC-004 Register with a password that breaks the password rules",
+      "sectionPaths": [
+        "FR-01 User Registration"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7057
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-12",
+      "testCaseId": 69218,
+      "testCaseNumber": 5,
+      "testCaseName": "TC-005 Register with all mandatory fields empty",
+      "sectionPaths": [
+        "FR-01 User Registration"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7057
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-13",
+      "testCaseId": 69221,
+      "testCaseNumber": 8,
+      "testCaseName": "TC-008 Login with an email that is not registered",
+      "sectionPaths": [
+        "FR-02 Login and Authentication"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7058
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-14",
+      "testCaseId": 69222,
+      "testCaseNumber": 9,
+      "testCaseName": "TC-009 Login with empty email and password",
+      "sectionPaths": [
+        "FR-02 Login and Authentication"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7058
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-15",
+      "testCaseId": 69225,
+      "testCaseNumber": 12,
+      "testCaseName": "TC-012 Session expires after 30 minutes of inactivity (NFR-02)",
+      "sectionPaths": [
+        "FR-02 Login and Authentication"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7058
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-16",
+      "testCaseId": 69226,
+      "testCaseNumber": 13,
+      "testCaseName": "TC-013 Homepage shows books with cover, title, author and price",
+      "sectionPaths": [
+        "FR-03 Browse Catalog"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7059
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-17",
+      "testCaseId": 69229,
+      "testCaseNumber": 16,
+      "testCaseName": "TC-016 Search for a book by title (AC-06)",
+      "sectionPaths": [
+        "FR-04 Search Books"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7060
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-18",
+      "testCaseId": 69230,
+      "testCaseNumber": 17,
+      "testCaseName": "TC-017 Search for a book by author",
+      "sectionPaths": [
+        "FR-04 Search Books"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7060
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-19",
+      "testCaseId": 69233,
+      "testCaseNumber": 20,
+      "testCaseName": "TC-020 Search with an empty box or only spaces",
+      "sectionPaths": [
+        "FR-04 Search Books"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7060
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-20",
+      "testCaseId": 69237,
+      "testCaseNumber": 24,
+      "testCaseName": "TC-024 Try to add an out-of-stock book (AC-10)",
+      "sectionPaths": [
+        "FR-06 Add to Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7062
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "skipped",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-21",
+      "testCaseId": 69238,
+      "testCaseNumber": 25,
+      "testCaseName": "TC-025 Add two different books and check the total",
+      "sectionPaths": [
+        "FR-06 Add to Cart"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7062
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-22",
+      "testCaseId": 69242,
+      "testCaseNumber": 29,
+      "testCaseName": "TC-029 Cart contents are kept after login (AC-12)",
+      "sectionPaths": [
+        "FR-08 Checkout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7064
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-23",
+      "testCaseId": 69246,
+      "testCaseNumber": 33,
+      "testCaseName": "TC-033 Pay with a valid card (AC-13)",
+      "sectionPaths": [
+        "FR-09 Payment"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7066
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "skipped",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-24",
+      "testCaseId": 69247,
+      "testCaseNumber": 34,
+      "testCaseName": "TC-034 Pay with a declined card (AC-14)",
+      "sectionPaths": [
+        "FR-09 Payment"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7066
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "skipped",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-25",
+      "testCaseId": 69250,
+      "testCaseNumber": 37,
+      "testCaseName": "TC-037 Confirmation email is sent",
+      "sectionPaths": [
+        "FR-10 Order Confirmation"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7067
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "skipped",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-26",
+      "testCaseId": 69251,
+      "testCaseNumber": 38,
+      "testCaseName": "TC-038 Update the delivery address (AC-16)",
+      "sectionPaths": [
+        "FR-11 Manage Account"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7068
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-27",
+      "testCaseId": 69254,
+      "testCaseNumber": 41,
+      "testCaseName": "TC-041 Catalog and details pages load in 3 seconds or less",
+      "sectionPaths": [
+        "NFR-01 Performance"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7070
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-28",
+      "testCaseId": 69255,
+      "testCaseNumber": 42,
+      "testCaseName": "TC-042 Site uses HTTPS on all pages",
+      "sectionPaths": [
+        "NFR-02 Security"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7071
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-29",
+      "testCaseId": 69258,
+      "testCaseNumber": 45,
+      "testCaseName": "TC-045 Layout on a mobile screen",
+      "sectionPaths": [
+        "NFR-07 Compatibility"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7072
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-30",
+      "testCaseId": 69259,
+      "testCaseNumber": 46,
+      "testCaseName": "TC-046 Main flow in different browsers",
+      "sectionPaths": [
+        "NFR-07 Compatibility"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7072
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-31",
+      "testCaseId": 69215,
+      "testCaseNumber": 2,
+      "testCaseName": "TC-002 Register with an email that is already registered (AC-02)",
+      "sectionPaths": [
+        "FR-01 User Registration"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7057
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-32",
+      "testCaseId": 69219,
+      "testCaseNumber": 6,
+      "testCaseName": "TC-006 Login with correct email and password (AC-03)",
+      "sectionPaths": [
+        "FR-02 Login and Authentication"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7058
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-33",
+      "testCaseId": 69223,
+      "testCaseNumber": 10,
+      "testCaseName": "TC-010 Logout from the account",
+      "sectionPaths": [
+        "FR-02 Login and Authentication"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7058
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-34",
+      "testCaseId": 69227,
+      "testCaseNumber": 14,
+      "testCaseName": "TC-014 Browse books by category (AC-05)",
+      "sectionPaths": [
+        "FR-03 Browse Catalog"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7059
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-35",
+      "testCaseId": 69231,
+      "testCaseNumber": 18,
+      "testCaseName": "TC-018 Search by category name",
+      "sectionPaths": [
+        "FR-04 Search Books"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7060
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-36",
+      "testCaseId": 69235,
+      "testCaseNumber": 22,
+      "testCaseName": "TC-022 Out-of-stock label on the details page (AC-10)",
+      "sectionPaths": [
+        "FR-05 Book Details"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7061
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "skipped",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-37",
+      "testCaseId": 69239,
+      "testCaseNumber": 26,
+      "testCaseName": "TC-026 Increase the quantity of a book",
+      "sectionPaths": [
+        "FR-07 Manage Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7063
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-38",
+      "testCaseId": 69240,
+      "testCaseNumber": 27,
+      "testCaseName": "TC-027 Enter zero or a negative quantity",
+      "sectionPaths": [
+        "FR-07 Manage Cart"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7063
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-39",
+      "testCaseId": 69248,
+      "testCaseNumber": 35,
+      "testCaseName": "TC-035 Pay with an expired card or wrong card number",
+      "sectionPaths": [
+        "FR-09 Payment"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7066
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "skipped",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-40",
+      "testCaseId": 69252,
+      "testCaseNumber": 39,
+      "testCaseName": "TC-039 Save the profile with invalid data",
+      "sectionPaths": [
+        "FR-11 Manage Account"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7068
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-41",
+      "testCaseId": 69256,
+      "testCaseNumber": 43,
+      "testCaseName": "TC-043 SQL injection attempt in the search box",
+      "sectionPaths": [
+        "NFR-02 Security"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7071
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-42",
+      "testCaseId": 69234,
+      "testCaseNumber": 21,
+      "testCaseName": "TC-021 Open a book details page (AC-08)",
+      "sectionPaths": [
+        "FR-05 Book Details"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7061
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-43",
+      "testCaseId": 69243,
+      "testCaseNumber": 30,
+      "testCaseName": "TC-030 Guest cannot check out without logging in (AC-12)",
+      "sectionPaths": [
+        "FR-08 Checkout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7065
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Guest is able to checkout wihout logging in. ",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-44",
+      "testCaseId": 69244,
+      "testCaseNumber": 31,
+      "testCaseName": "TC-031 Checkout with delivery address and order summary",
+      "sectionPaths": [
+        "FR-08 Checkout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7065
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-45",
+      "testCaseId": 69249,
+      "testCaseNumber": 36,
+      "testCaseName": "TC-036 Order confirmation page shows order number (AC-13)",
+      "sectionPaths": [
+        "FR-10 Order Confirmation"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7067
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 411,
+      "executedByName": "Mohsin Ali",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    }
+  ],
+  "summary": {
+    "total": 46,
+    "passed": 39,
+    "failed": 1,
+    "skipped": 6,
+    "duration": 0
+  }
+}
